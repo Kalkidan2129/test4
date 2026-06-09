@@ -11,7 +11,7 @@
 
 ## About
 
-This portfolio showcases 1 data analytics and business intelligence projects focused on business intelligence and data analytics. It demonstrates practical experience in transforming raw project work into professional dashboards, analytics solutions, and business-focused reporting outputs.
+I am a data analyst skilled in transforming complex datasets into clear, actionable insights using tools like Power BI for dashboarding and reporting. My work focuses on extracting meaningful trends and patterns through data mining, ETL processes, and data warehousing to support informed decision-making. I am passionate about applying these skills to socially impactful themes, delivering business intelligence solutions that drive understanding and strategic action.
 
 ---
 
@@ -30,7 +30,7 @@ This portfolio showcases 1 data analytics and business intelligence projects foc
 
 ## 1. US SCHOOL SHOOTING DASHBOARD
 
-Developedan interactive Power BI dashboard analyzing US school shooting fatalities by month, category, school type, and state from 1990‑2020 to inform security decisions. Demonstrates data transformation, modeling, and visualization expertise for business intelligence.
+This project delivers a comprehensive dashboard analyzing US school shooting data from 1990 to 2020 to support informed decision-making on enhancing school security. It leverages Power BI to visualize fatalities, trends, and categories across states and school types for business and policy stakeholders.
 
 <br><br>
 

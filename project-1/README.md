@@ -3,54 +3,52 @@
 
 ## Project Summary
 
-School is an educational institution designed to provide learning spaces and learning environments for the teaching of students under the direction of teachers.
-
-    Children, teenager and adults find themselves in these places because they are filled with the desire to learn in order to impact our world. Unfortunately, we have noticed that these places of learning are sometimes turning into fields of violence that destroy lives. School Shooting has become recurring events in America. Having a deeper idea of this situation will allow us to make practical arrangements to better understand them and save lives.
-
-    With school shooting being a major issue in our nation, let’s in this Project analyze the Percentage Fatalities and Year over Year by Month, Category, School type and states in the United States from 1990 to 2020. This will enable a better approach in making decision on how to enhance school security system in US.
+This project developed a comprehensive Power BI dashboard analyzing US school shooting data from 1990 to 2020. It provides detailed insights on fatalities by month, category, school type, and state to inform security enhancement decisions. The dashboard enables stakeholders to better understand trends and patterns in school shootings across the nation.
 
 ---
 
 ## Business Problem
 
-Organizations need clear analytics outputs that transform raw project data into actionable insights for better decision-making.
+School shootings have become a recurring and tragic issue in the United States, threatening the safety of students and educators. There is a critical need to analyze historical data to identify patterns and inform practical measures to enhance school security and save lives. Without clear insights, decision-makers lack the necessary information to effectively address this problem.
 
 ---
 
 ## Objective
 
-- Analyze datasets and build machine learning workflows to identify predictive patterns.
-- Prepare and transform data for model training, evaluation, and forecasting tasks.
-- Present AI and machine learning insights in a professional portfolio-ready format.
+- Analyze percentage fatalities and year-over-year trends by month, category, school type, and state.
+- Create an interactive Power BI dashboard for clear visualization of school shooting data.
+- Enable data-driven decision making to improve school security systems nationwide.
 
 ---
 
 ## Tools & Technologies
 
-- Python
-- Pandas
-- Machine Learning
-- Forecasting
-- Data Analytics
+- Power BI
+- Excel
+- DAX (Data Analysis Expressions)
+- Data Transformation (ETL)
+- Data Modeling
+- Data Visualization
+- Calendar Table Creation
 
 ---
 
 ## Project Workflow
 
-- Prepared and cleaned the dataset for machine learning analysis.
-- Explored data patterns and feature relationships.
-- Built predictive or analytical models using Python-based workflows.
-- Evaluated model performance and analytical outputs.
-- Documented findings and business recommendations.
+- Import and load Excel data into Power BI.
+- Transform data by cleaning and replacing null values in key columns.
+- Create a calendar table using DAX for time-based analysis.
+- Build relationships and format date fields between data tables.
+- Develop measures and design the final interactive dashboard with slicers and visuals.
 
 ---
 
 ## Key Insights
 
-- Used SQL queries to extract and analyze structured business data.
-- Joined and transformed relational datasets to support reporting needs.
-- Identified patterns from database records for business decision-making.
-- Presented query-driven insights in a recruiter-friendly analytics format.
+- School shooting fatalities vary significantly by month and year, highlighting temporal trends.
+- Different school types and categories exhibit distinct patterns in shooting incidents.
+- Geographic analysis reveals state-level differences in school shooting occurrences and fatalities.
+- Data cleansing and proper modeling are essential for accurate and actionable insights.
 
 ---
 
@@ -62,9 +60,9 @@ Organizations need clear analytics outputs that transform raw project data into 
 
 ## Business Impact
 
-- Supports predictive analytics and data-driven forecasting workflows.
-- Improves business visibility through AI-driven trend and pattern analysis.
-- Demonstrates practical machine learning and predictive analytics skills.
+- Provides stakeholders with actionable insights to prioritize security enhancements in schools.
+- Supports informed policy-making to address and reduce school shooting incidents.
+- Facilitates ongoing monitoring and evaluation of school safety measures through dynamic reporting.
 
 ---
 
