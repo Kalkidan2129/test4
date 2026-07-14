@@ -1,17 +1,17 @@
-# Hi, I'm kalkidan 👋
+# Hi, I'm Kalkidan Bezabeh 👋
 
 ## Power BI Developer
 
 
 ## Skills & Tools
 
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=white" alt="Power BI"> <img src="https://img.shields.io/badge/Education-025E8C?style=for-the-badge&logoColor=white" alt="Education"> <img src="https://img.shields.io/badge/ETL-3776AB?style=for-the-badge&logoColor=white" alt="ETL"> <img src="https://img.shields.io/badge/Product%20Overview-217346?style=for-the-badge&logoColor=white" alt="Product Overview"> <img src="https://img.shields.io/badge/Deployment-FF7A00?style=for-the-badge&logoColor=white" alt="Deployment"> <img src="https://img.shields.io/badge/Tag%20Test%20Ali%20Category-00A6A6?style=for-the-badge&logoColor=white" alt="Tag Test Ali Category"> <img src="https://img.shields.io/badge/Data%20Mining-6A5ACD?style=for-the-badge&logoColor=white" alt="Data Mining"> <img src="https://img.shields.io/badge/Data%20Warehousing-D83B01?style=for-the-badge&logoColor=white" alt="Data Warehousing"> <img src="https://img.shields.io/badge/financial%20modelers-F2C811?style=for-the-badge&logoColor=white" alt="financial modelers"> <img src="https://img.shields.io/badge/front%20end%20developers-025E8C?style=for-the-badge&logoColor=white" alt="front end developers">
+<img src="https://img.shields.io/badge/NexusMax-F2C811?style=for-the-badge&logoColor=white" alt="NexusMax"> <img src="https://img.shields.io/badge/Python-025E8C?style=for-the-badge&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Microsoft%20Fabric-3776AB?style=for-the-badge&logoColor=white" alt="Microsoft Fabric"> <img src="https://img.shields.io/badge/Power%20BI-217346?style=for-the-badge&logoColor=white" alt="Power BI"> <img src="https://img.shields.io/badge/NumPy-FF7A00?style=for-the-badge&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Pandas-00A6A6?style=for-the-badge&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/Jupyter%20Notebook-6A5ACD?style=for-the-badge&logoColor=white" alt="Jupyter Notebook"> <img src="https://img.shields.io/badge/SQL%20Server-D83B01?style=for-the-badge&logoColor=white" alt="SQL Server"> <img src="https://img.shields.io/badge/Excel-F2C811?style=for-the-badge&logoColor=white" alt="Excel"> <img src="https://img.shields.io/badge/Microsoft%20Azure-025E8C?style=for-the-badge&logoColor=white" alt="Microsoft Azure">
 
 ---
 
 ## About
 
-I am a data analyst skilled in transforming complex datasets into clear, actionable insights using tools like Power BI for dashboarding and reporting. My work focuses on extracting meaningful trends and patterns through data mining, ETL processes, and data warehousing to support informed decision-making. I am passionate about applying these skills to socially impactful themes, delivering business intelligence solutions that drive understanding and strategic action.
+I am a data analyst skilled in transforming complex, raw datasets into clear, actionable insights using tools such as Python, Power BI, and Microsoft Fabric. My work integrates data engineering, machine learning, and business intelligence to build dynamic dashboards and reports that support data-driven decision-making across industries like telecommunications and healthcare. I focus on delivering end-to-end analytics solutions that enable forecasting, performance tracking, and strategic interventions through effective data visualization and predictive modeling.
 
 ---
 
@@ -20,21 +20,58 @@ I am a data analyst skilled in transforming complex datasets into clear, actiona
 
 <table>
 <tr>
-<td width="40%">
+<td width="45%" align="center" valign="middle">
 
-<img src="https://app.colaberry.com/uploads/ProjectRequest/32143/Final_US_School_Shooting_.PNG" width="100%">
+<img src="https://d2eiog5yno1qk7.cloudfront.net/StressTest_2.gif" width="100%" height="220">
 
 </td>
 
-<td width="60%">
+<td width="55%" valign="top">
 
-## 1. US SCHOOL SHOOTING DASHBOARD
+## Revenue Forecasting and Performance Analysis of Vodafone Qatar (2021–2023)
 
-This project delivers a comprehensive dashboard analyzing US school shooting data from 1990 to 2020 to support informed decision-making on enhancing school security. It leverages Power BI to visualize fatalities, trends, and categories across states and school types for business and policy stakeholders.
+Built a unified, ML-ready analytics platform using NexusMax to forecast Vodafone Qatar’s revenue and churn, empowering finance and strategy teams with actionable business insights.
 
-<br><br>
+<br>
 
-<a href="./project-1/README.md">View Full Project →</a>
+<code>NexusMax</code> <code>Python</code> <code>Microsoft Fabric</code>
+
+<br>
+
+<p align="right">
+  <a href="./project-1/README.md"><b>View Full Project →</b></a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+
+<table>
+<tr>
+<td width="45%" align="center" valign="middle">
+
+<img src="https://d2eiog5yno1qk7.cloudfront.net/Final_Readmission_Dashboard.PNG" width="100%" height="220">
+
+</td>
+
+<td width="55%" valign="top">
+
+## 30-Day Hospital Readmission Insights and Cost Trends
+
+Built predictive models and an interactive Power BI dashboard to identify high-risk patients and cost drivers, enabling proactive interventions to reduce 30-day hospital readmissions.
+
+<br>
+
+<code>Python</code> <code>Microsoft Fabric</code> <code>Power BI</code>
+
+<br>
+
+<p align="right">
+  <a href="./project-2/README.md"><b>View Full Project →</b></a>
+</p>
 
 </td>
 </tr>
@@ -47,4 +84,4 @@ This project delivers a comprehensive dashboard analyzing US school shooting dat
 
 ## Contact
 
-<a href="https://github.com/Kalkidan2129"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/Kalkidan2129"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a> <a href="mailto:kalkidankin@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>

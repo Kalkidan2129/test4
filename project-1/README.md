@@ -1,54 +1,53 @@
 
-# US SCHOOL SHOOTING DASHBOARD
+# Revenue Forecasting and Performance Analysis of Vodafone Qatar (2021–2023)
 
-## Project Summary
+## Project Overview
 
-This project developed a comprehensive Power BI dashboard analyzing US school shooting data from 1990 to 2020. It provides detailed insights on fatalities by month, category, school type, and state to inform security enhancement decisions. The dashboard enables stakeholders to better understand trends and patterns in school shootings across the nation.
+This project transformed Vodafone Qatar’s telecom data into a comprehensive analytics platform using NexusMax, Python, and Microsoft Fabric. It enabled accurate revenue forecasting, churn analysis, and performance tracking through a unified, machine-learning-ready dataset and interactive dashboards. The solution empowered finance and strategy teams with actionable insights for smarter decision-making.
 
 ---
 
 ## Business Problem
 
-School shootings have become a recurring and tragic issue in the United States, threatening the safety of students and educators. There is a critical need to analyze historical data to identify patterns and inform practical measures to enhance school security and save lives. Without clear insights, decision-makers lack the necessary information to effectively address this problem.
+Vodafone Qatar faced challenges in understanding revenue fluctuations and churn across regions and customer segments, limiting forecasting accuracy and budget planning. Without a consolidated view of key metrics, finance and strategy teams struggled to make confident, data-driven decisions. This project addressed the need for a unified analytics foundation to reduce forecasting uncertainty and improve performance visibility.
 
 ---
 
 ## Objective
 
-- Analyze percentage fatalities and year-over-year trends by month, category, school type, and state.
-- Create an interactive Power BI dashboard for clear visualization of school shooting data.
-- Enable data-driven decision making to improve school security systems nationwide.
+- Improve quarterly revenue forecast accuracy to optimize budget allocation
+- Reduce churn in key customer segments to protect recurring revenue
+- Create a unified, ML-ready dataset for advanced analytics and reporting
 
 ---
 
 ## Tools & Technologies
 
+- NexusMax
+- Python
+- Microsoft Fabric
 - Power BI
-- Excel
-- DAX (Data Analysis Expressions)
-- Data Transformation (ETL)
-- Data Modeling
-- Data Visualization
-- Calendar Table Creation
+- NumPy
+- Pandas
 
 ---
 
 ## Project Workflow
 
-- Import and load Excel data into Power BI.
-- Transform data by cleaning and replacing null values in key columns.
-- Create a calendar table using DAX for time-based analysis.
-- Build relationships and format date fields between data tables.
-- Develop measures and design the final interactive dashboard with slicers and visuals.
+- Data cleaning and standardization of raw telecom data
+- Feature engineering and creation of ML-ready dataset
+- Application of supervised regression models for revenue forecasting
+- Development of interactive Power BI dashboards for KPI visualization
+- Delivery of actionable insights to finance and strategy teams
 
 ---
 
 ## Key Insights
 
-- School shooting fatalities vary significantly by month and year, highlighting temporal trends.
-- Different school types and categories exhibit distinct patterns in shooting incidents.
-- Geographic analysis reveals state-level differences in school shooting occurrences and fatalities.
-- Data cleansing and proper modeling are essential for accurate and actionable insights.
+- Total revenue increased 14% quarter-over-quarter, driven largely by Doha’s 72M subscribers
+- Churn rate for high-value prepaid customers rose by 0.3% QoQ, impacting revenue stability
+- Network availability was exceptionally high at 99.95%, supporting strong customer retention
+- Postpaid and fixed broadband segments exhibited churn rates above overall average, risking $8–12K annual revenue loss
 
 ---
 
@@ -60,9 +59,9 @@ School shootings have become a recurring and tragic issue in the United States, 
 
 ## Business Impact
 
-- Provides stakeholders with actionable insights to prioritize security enhancements in schools.
-- Supports informed policy-making to address and reduce school shooting incidents.
-- Facilitates ongoing monitoring and evaluation of school safety measures through dynamic reporting.
+- Enhanced forecasting accuracy enabled optimized investment in high-growth segments
+- Reduced uncertainty in revenue planning improved budget confidence for finance teams
+- Faster access to consolidated insights accelerated strategic decision-making
 
 ---
 
