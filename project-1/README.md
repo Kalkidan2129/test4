@@ -3,21 +3,21 @@
 
 ## Project Overview
 
-This project transformed Vodafone Qatar’s telecom data into a comprehensive analytics platform using NexusMax, Python, and Microsoft Fabric. It enabled accurate revenue forecasting, churn analysis, and performance tracking through a unified, machine-learning-ready dataset and interactive dashboards. The solution empowered finance and strategy teams with actionable insights for smarter decision-making.
+This project transformed Vodafone Qatar’s raw telecom data into a consolidated, machine learning-ready dataset using NexusMax, Python, and Microsoft Fabric. It enabled advanced forecasting and performance tracking by uncovering patterns in revenue, churn, and customer behavior. The resulting dashboard supports data-driven decision-making for finance and strategy teams.
 
 ---
 
 ## Business Problem
 
-Vodafone Qatar faced challenges in understanding revenue fluctuations and churn across regions and customer segments, limiting forecasting accuracy and budget planning. Without a consolidated view of key metrics, finance and strategy teams struggled to make confident, data-driven decisions. This project addressed the need for a unified analytics foundation to reduce forecasting uncertainty and improve performance visibility.
+Telecom revenue performance varied significantly across regions and customer segments, with unclear visibility into growth and risk areas. Fluctuating churn and subscriber behavior created forecasting uncertainty, hindering confident budget planning. Finance and strategy teams lacked a unified view of revenue, churn, and network performance over time.
 
 ---
 
 ## Objective
 
-- Improve quarterly revenue forecast accuracy to optimize budget allocation
+- Improve quarterly revenue forecasting accuracy to optimize budget allocation
 - Reduce churn in key customer segments to protect recurring revenue
-- Create a unified, ML-ready dataset for advanced analytics and reporting
+- Create a unified, ML-ready data foundation for performance tracking and strategic planning
 
 ---
 
@@ -27,27 +27,27 @@ Vodafone Qatar faced challenges in understanding revenue fluctuations and churn 
 - Python
 - Microsoft Fabric
 - Power BI
-- NumPy
+- Numtra
 - Pandas
 
 ---
 
 ## Project Workflow
 
-- Data cleaning and standardization of raw telecom data
-- Feature engineering and creation of ML-ready dataset
-- Application of supervised regression models for revenue forecasting
-- Development of interactive Power BI dashboards for KPI visualization
-- Delivery of actionable insights to finance and strategy teams
+- Cleaned and standardized raw Vodafone Qatar telecom data
+- Engineered and validated key metrics including revenue, churn, and ARPU
+- Built a centralized date table for consistent time-based analysis
+- Applied supervised regression models for quarterly revenue forecasting
+- Developed Power BI dashboards to visualize performance and forecast insights
 
 ---
 
 ## Key Insights
 
-- Total revenue increased 14% quarter-over-quarter, driven largely by Doha’s 72M subscribers
+- Total revenue increased 14% quarter-over-quarter, driven primarily by Doha region
 - Churn rate for high-value prepaid customers rose by 0.3% QoQ, impacting revenue stability
-- Network availability was exceptionally high at 99.95%, supporting strong customer retention
-- Postpaid and fixed broadband segments exhibited churn rates above overall average, risking $8–12K annual revenue loss
+- Network availability remained extremely high at 99.95%, supporting customer retention efforts
+- Churn in Mobile Postpaid and Fixed Broadband segments exceeded overall churn, causing avoidable revenue loss
 
 ---
 
@@ -60,8 +60,8 @@ Vodafone Qatar faced challenges in understanding revenue fluctuations and churn 
 ## Business Impact
 
 - Enhanced forecasting accuracy enabled optimized investment in high-growth segments
-- Reduced uncertainty in revenue planning improved budget confidence for finance teams
-- Faster access to consolidated insights accelerated strategic decision-making
+- Reduced uncertainty in revenue planning through unified analytics platform
+- Accelerated access to actionable insights for finance and strategy teams
 
 ---
 
